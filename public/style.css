@@ -1,0 +1,50 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+body{
+    height:100vh;
+}
+
+.container{
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-content: center;
+    text-align: center;
+    align-items: center;
+    background-color: burlywood;
+}
+
+.box{
+ 
+     background-color: rgb(87, 138, 183);
+    width: 400px;
+    height: 400px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-content: center;
+    text-align: center;
+    align-items: center;
+    border-radius: 30px;
+}
+
+.box input{
+    width: 180px;
+    height: 30px;
+    background-color: aqua;
+    text-align: center;
+    border-radius: 7px;
+}
+
+button{
+    width: 180px;
+    height: 30px;
+    border-radius: 7px;
+}
+.box h1{
+    padding: 60px;
+}
